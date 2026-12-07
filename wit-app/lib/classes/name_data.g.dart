@@ -8,7 +8,7 @@ part of 'name_data.dart';
 
 class NameDataAdapter extends TypeAdapter<NameData> {
   @override
-  final int typeId = 3;
+  final typeId = 3;
 
   @override
   NameData read(BinaryReader reader) {
@@ -17,7 +17,7 @@ class NameDataAdapter extends TypeAdapter<NameData> {
       for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
     };
     return NameData(
-      fields[0] as int,
+      (fields[0] as num).toInt(),
       fields[1] as String,
       (fields[2] as List).cast<String>(),
       (fields[3] as List).cast<String>(),

@@ -15,7 +15,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # In iOS, build-name is used as CFBundleShortVersionString while build-number used as CFBundleVersion.
 # Read more about iOS versioning at
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
-version: 1.3.2+20
+version: 1.3.3+21
 
 environment:
   sdk: ^3.13.0
@@ -29,23 +29,24 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+
   cupertino_icons: ^2.0.0
   image_picker: ^1.2.4
   camera: ^0.12.2
   path_provider: ^2.1.6
   path: ^1.9.1
   intl: ^0.20.3
-  hive: ^2.2.3
-  hive_flutter: ^1.1.0
+  hive_ce: ^2.20.2
+  hive_ce_flutter: ^2.4.0
   flutter_onnxruntime: ^1.9.0
   image: ^4.12.0
   url_launcher: ^6.3.3
 
 dev_dependencies:
+  hive_ce_generator: ^1.12.1
+  build_runner: ^2.4.13
   flutter_test:
     sdk: flutter
-  hive_generator: ^2.0.1
-  build_runner: ^2.4.13
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is

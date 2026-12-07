@@ -8,7 +8,7 @@ part of 'classification_result.dart';
 
 class ClassificationResultAdapter extends TypeAdapter<ClassificationResult> {
   @override
-  final int typeId = 1;
+  final typeId = 1;
 
   @override
   ClassificationResult read(BinaryReader reader) {

@@ -8,7 +8,7 @@ part of 'prediction.dart';
 
 class PredictionAdapter extends TypeAdapter<Prediction> {
   @override
-  final int typeId = 2;
+  final typeId = 2;
 
   @override
   Prediction read(BinaryReader reader) {
@@ -17,9 +17,9 @@ class PredictionAdapter extends TypeAdapter<Prediction> {
       for (int i = 0; i < numOfFields; i++) reader.readByte(): reader.read(),
     };
     return Prediction(
-      fields[0] as int,
+      (fields[0] as num).toInt(),
       fields[1] as String,
-      fields[2] as double,
+      (fields[2] as num).toDouble(),
       fields[3] as NameData,
     );
   }

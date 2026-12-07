@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 import 'dart:io';
 
 import 'package:intl/intl.dart';
-import 'package:hive/hive.dart';
+import 'package:hive_ce/hive_ce.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:path/path.dart' as path;
 import 'package:url_launcher/url_launcher_string.dart';
